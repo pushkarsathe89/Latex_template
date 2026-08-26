@@ -1,23 +1,49 @@
-\documentclass{article}
+% ==============================================================================
+% Custom Multi-Purpose LaTeX Template
+% Repository: https://github.com/pushkarsathe89/Latex_template
+% Author: Pushkar Sathe
+%
+% DOCUMENT MODES:
+%   - mode=academic  : Academic paper / Journal preprint (default)
+%   - mode=report    : Technical / Engineering report with metadata control block
+%   - mode=proposal  : Business proposal / White paper layout
+%
+% FONT OPTIONS:
+%   - font=serif     : Classic serif typography (default)
+%   - font=sans      : Modern sans-serif font
+% ==============================================================================
+
+\documentclass[mode=academic,font=serif,11pt,a4paper]{custom-article}
 \input{preamble}
 
-\title{Paper Title: Subtitle}
+% Document Metadata (Used across Academic, Technical Report, and Proposal modes)
+\title{Document Title: Subtitle or Project Name}
+\subtitle{Secondary Description or Technical Subtitle}
 
 \author[1,*]{Author 1}
 \author[2]{Author 2}
 
-\affil[1]{Department, Institution, City, Country}
-\affil[2]{Department, Institution, City, Country}
-\affil[*]{Corresponding author: email@example.com}
+\affil[1]{Department / Division, Institution / Organization, City, Country}
+\affil[2]{Department / Division, Institution / Organization, City, Country}
+
+\organization{Acme Research \& Engineering}
+\client{Global Enterprise Partner}
+\documentid{TR-2026-08}
+\version{1.0.0}
+\status{Final Release}
+
+\authorinfo{*Contact author: author@example.com}
 
 \date{\today}
 
 \begin{document}
 \maketitle
 
+% Executive Summary (for reports/proposals) or Abstract (for academic papers)
+\input{sections/abstract}
+
 \keywords{Keyword 1, Keyword 2, Keyword 3}
 
-\input{sections/abstract}
 \input{sections/introduction}
 \input{sections/related}
 \input{sections/methodology}
@@ -28,19 +54,25 @@
 % Supplementary material can be included here or in a separate file
 % \input{sections/supplementary}
 
-\bibliographystyle{plain}
-\bibliography{references}
+% Callout / Highlight box example
+\begin{callout}[Key Project Takeaway]
+This template seamlessly adapts to academic publications, technical reports, and business proposals while maintaining crisp formatting, repository tracking, and professional layout.
+\end{callout}
 
-\section*{Acknowledgements}
+\begin{acknowledgments}
 Funding and support acknowledgements.
+\end{acknowledgments}
 
-\section*{Author contribution statement}
-Author contributions.
+\section*{Author Contribution Statement}
+Author contributions and roles.
 
 \section*{Additional Information}
 The authors declare no competing interests.
 
 \section*{Disclaimer}
 Disclaimer text if required.
+
+\bibliographystyle{plain}
+\bibliography{references}
 
 \end{document}

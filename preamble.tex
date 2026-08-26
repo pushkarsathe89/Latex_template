@@ -1,6 +1,8 @@
 % Encoding and Fonts
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype} % Fine-grained typography improvements
 
 % Mathematics
 \usepackage{amsmath}
@@ -18,18 +20,27 @@
 \usepackage{multirow}
 \usepackage{array}
 
-% Layout and Formatting
+% Colors, Layout and Formatting
+\usepackage{xcolor}
 \usepackage[margin=1in]{geometry}
 \usepackage{authblk} % For author affiliations
-\usepackage{hyperref} % For hyperlinks
-\usepackage{xcolor}
 
 % Bibliography
-\usepackage{cite} % or biblatex
+\usepackage{cite}
+
+% Hyperlinks & Cross-Referencing
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!70!black,
+    citecolor=green!50!black,
+    urlcolor=blue!80!black,
+    pdfauthor={Author Name},
+    pdftitle={Paper Title}
+}
+\usepackage[capitalize,nameinlink]{cleveref} % Smart referencing (load after hyperref)
 
 % Custom commands
-\providecommand{\keywords}[1]
-{
-  \small	
-  \textbf{\textit{Keywords---}} #1
+\providecommand{\keywords}[1]{%
+  \small\textbf{\textit{Keywords---}} #1%
 }
